@@ -1,8 +1,8 @@
-**What is continuous integration?**
+## What is continuous integration?
 
 Continuous integration (CI) is the practice of automating the integration of code changes from multiple contributors into a single software project. It’s a primary DevOps best practice, allowing developers to frequently merge code changes into a central repository where builds and tests then run. Automated tools are used to assert the new code’s correctness before integration.
 
-**Github Actions:**
+## Github Actions:
 
 - [Checkout Action](https://github.com/actions/checkout)
 - [Setup Java](https://github.com/actions/setup-java)
@@ -12,5 +12,5 @@ Continuous integration (CI) is the practice of automating the integration of cod
 - [Archive Files](https://github.com/TheDoctor0/zip-release)
 - [Create Github Release](https://github.com/actions/create-release)
 
-**Pull Request Template configuration**
+## Pull Request Template configuration
 - [Configure pull request template](https://embeddedartistry.com/blog/2017/08/04/a-github-pull-request-template-for-your-projects/)
